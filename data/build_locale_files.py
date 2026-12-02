@@ -1,10 +1,24 @@
+# Copyright 2026 emkay-voice
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 """Generates all intent/dialog files (+ skill.json) for
 ovos-skill-geometry across 5 locales - hand-authored content,
 centralized in one script for efficiency rather than 100+ individual
 file writes. Run once by hand; not part of the shipped skill."""
 from pathlib import Path
 
-REPO = Path("/home/andlo/ovos-skill-geometry")
+REPO = Path(__file__).resolve().parents[1]
 
 INTENTS = {
     "en-us": {
@@ -226,10 +240,15 @@ SKILL_JSON = {
 # Write everything out
 import json
 
+def _cased(lang):
+    """locale folder name for a lang tag: en-us -> en-US."""
+    a, _, b = lang.partition("-")
+    return f"{a}-{b.upper()}" if b else a
+
 LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
 
 for lang in LOCALES:
-    lang_dir = REPO / "locale" / lang
+    lang_dir = REPO / "locale" / _cased(lang)
     lang_dir.mkdir(parents=True, exist_ok=True)
 
     for name, lines in INTENTS[lang].items():
@@ -240,17 +259,17 @@ for lang in LOCALES:
 
     sj = SKILL_JSON[lang]
     skill_json = {
-        "skill_id": "ovos-skill-geometry.andlo",
-        "source": "https://github.com/andlo/ovos-skill-geometry",
+        "skill_id": "ovos-skill-geometry.emkay-voice",
+        "source": "https://github.com/emkay-voice/ovos-skill-geometry",
         "package_name": "ovos-skill-geometry",
         "pip_spec": "ovos-skill-geometry",
-        "license": "GPL-3.0-or-later",
-        "author": "andlo",
+        "license": "Apache-2.0",
+        "author": "emkay-voice",
         "name": sj["name"],
         "description": sj["description"],
         "examples": sj["examples"],
         "tags": sj["tags"],
-        "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry/main/icon.png",
+        "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png",
     }
     with open(lang_dir / "skill.json", "w", encoding="utf-8") as f:
         json.dump(skill_json, f, ensure_ascii=False, indent=2)

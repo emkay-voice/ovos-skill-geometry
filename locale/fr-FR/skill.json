@@ -1,10 +1,10 @@
 {
-  "skill_id": "ovos-skill-geometry.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geometry",
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
   "package_name": "ovos-skill-geometry",
   "pip_spec": "ovos-skill-geometry",
   "license": "Apache-2.0",
-  "author": "andlo",
+  "author": "emkay-voice",
   "name": "Géométrie",
   "description": "Connaissances en géométrie - définitions des formes et termes, formules et calculs pour rectangles, carrés, triangles, cercles et le théorème de Pythagore. Entièrement hors ligne.",
   "examples": [
@@ -18,7 +18,8 @@
     "géométrie",
     "référence",
     "mathématiques",
-    "formes"
+    "formes",
+    "emkay"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry/main/icon.png"
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
 }

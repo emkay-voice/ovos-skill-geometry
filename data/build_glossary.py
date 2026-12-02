@@ -1,3 +1,17 @@
+# Copyright 2026 emkay-voice
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 """Generates locale/*/glossary_*.json and formula_words.json for
 ovos-skill-geometry - all hand-authored (no external dataset, unlike
 ovos-skill-geography), but centralized in one script rather than 100+
@@ -6,7 +20,12 @@ Run once by hand; not a build-time dependency of the shipped skill."""
 import json
 from pathlib import Path
 
-REPO = Path("/home/andlo/ovos-skill-geometry")
+def _cased(lang):
+    """locale folder name for a lang tag: en-us -> en-US."""
+    a, _, b = lang.partition("-")
+    return f"{a}-{b.upper()}" if b else a
+
+REPO = Path(__file__).resolve().parents[1]
 
 # Bounded, well-defined glossary (24 entries) - same "veldefineret,
 # stabil" philosophy as ovos-skill-geography's 194-country scope or
@@ -283,12 +302,12 @@ with open(REPO / "data" / "glossary.json", "w", encoding="utf-8") as f:
 print("data/glossary.json written -", len(GLOSSARY), "terms")
 
 for lang in LOCALES:
-    with open(REPO / "locale" / lang / "glossary_names.json", "w", encoding="utf-8") as f:
+    with open(REPO / "locale" / _cased(lang) / "glossary_names.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["term key -> the term's spoken name in this language."],
             **NAMES[lang]
         }, f, ensure_ascii=False, indent=2, sort_keys=True)
-    with open(REPO / "locale" / lang / "glossary_definitions.json", "w", encoding="utf-8") as f:
+    with open(REPO / "locale" / _cased(lang) / "glossary_definitions.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["term key -> one-sentence definition, hand-authored (no external "
                        "dataset for this skill, unlike ovos-skill-geography's country data). "
@@ -297,7 +316,7 @@ for lang in LOCALES:
                        "see DEVELOPMENT.md."],
             **DEFINITIONS[lang]
         }, f, ensure_ascii=False, indent=2, sort_keys=True)
-    with open(REPO / "locale" / lang / "formula_words.json", "w", encoding="utf-8") as f:
+    with open(REPO / "locale" / _cased(lang) / "formula_words.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["formula key -> the formula spoken in words."],
             **FORMULA_WORDS[lang]

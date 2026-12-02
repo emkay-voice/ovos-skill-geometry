@@ -6,7 +6,10 @@ and applied numerically) for rectangles, squares, triangles, circles,
 and Pythagoras' theorem. Fully offline, available in English, Danish,
 German, French, and Spanish.
 
-[![Tests](https://github.com/andlo/ovos-skill-geometry/actions/workflows/test.yml/badge.svg)](https://github.com/andlo/ovos-skill-geometry/actions/workflows/test.yml)
+It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
+the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
+
+[![Build](https://github.com/emkay-voice/ovos-skill-geometry/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-geometry/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-geometry.svg)](https://pypi.org/project/ovos-skill-geometry/)
 
 - [Glossary](#glossary)
@@ -59,7 +62,7 @@ cylinder, cone, pyramid, rectangular prism).
 ## A utility skill, not an educational one
 
 This provides KNOWLEDGE on demand - it doesn't quiz or teach.
-[ovos-skill-geometry-practice](https://github.com/andlo/ovos-skill-geometry-practice)
+[ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice)
 depends on this package directly (imports its glossary, formulas, and
 computation functions) for its quiz mode, the same relationship
 `ovos-skill-geography-practice` has with `ovos-skill-geography`.
@@ -98,3 +101,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Tags
 #geometry #reference #math #shapes
+
+## Licence
+
+Apache-2.0

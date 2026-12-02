@@ -1,10 +1,10 @@
 {
-  "skill_id": "ovos-skill-geometry.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geometry",
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
   "package_name": "ovos-skill-geometry",
   "pip_spec": "ovos-skill-geometry",
   "license": "Apache-2.0",
-  "author": "andlo",
+  "author": "emkay-voice",
   "name": "Geometry",
   "description": "Geometry knowledge - shape and term definitions, formulas, and applied calculations for rectangles, squares, triangles, circles, and the Pythagorean theorem. Fully offline.",
   "examples": [
@@ -19,7 +19,8 @@
     "reference",
     "math",
     "shapes",
-    "information"
+    "information",
+    "emkay"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry/main/icon.png"
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
 }
