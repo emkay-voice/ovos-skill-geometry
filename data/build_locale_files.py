@@ -240,10 +240,12 @@ SKILL_JSON = {
 # Write everything out
 import json
 
+
 def _cased(lang):
     """locale folder name for a lang tag: en-us -> en-US."""
     a, _, b = lang.partition("-")
     return f"{a}-{b.upper()}" if b else a
+
 
 LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
 

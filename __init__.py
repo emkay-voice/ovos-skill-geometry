@@ -43,7 +43,7 @@ from ovos_workshop.skills import OVOSSkill
 from ovos_workshop.decorators import intent_handler, common_query
 from ovos_workshop.intents import IntentBuilder
 
-from .figures import data_uri, equation, figure, svg, text, BLUE, WHITE
+from .figures import data_uri, equation, figure, svg, text, WHITE
 
 SKILL_ROOT = Path(__file__).resolve().parent
 DATA_DIR = SKILL_ROOT / "data"

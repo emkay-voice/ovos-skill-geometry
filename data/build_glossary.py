@@ -20,10 +20,12 @@ Run once by hand; not a build-time dependency of the shipped skill."""
 import json
 from pathlib import Path
 
+
 def _cased(lang):
     """locale folder name for a lang tag: en-us -> en-US."""
     a, _, b = lang.partition("-")
     return f"{a}-{b.upper()}" if b else a
+
 
 REPO = Path(__file__).resolve().parents[1]
 

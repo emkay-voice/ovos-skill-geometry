@@ -37,6 +37,7 @@ def _cased(lang):
     a, _, b = lang.partition("-")
     return f"{a}-{b.upper()}" if b else a
 
+
 PHRASES = {
     "da-dk": ["hvad er"],
     "de-de": ["was ist"],
