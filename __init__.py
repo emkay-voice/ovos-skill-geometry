@@ -43,6 +43,8 @@ from ovos_workshop.skills import OVOSSkill
 from ovos_workshop.decorators import intent_handler, common_query
 from ovos_workshop.intents import IntentBuilder
 
+from .figures import data_uri, equation, figure, svg, text, BLUE, WHITE
+
 SKILL_ROOT = Path(__file__).resolve().parent
 DATA_DIR = SKILL_ROOT / "data"
 LOCALE_DIR = SKILL_ROOT / "locale"
@@ -275,6 +277,30 @@ class Geometry(OVOSSkill):
     formula functions above - each handler resolves slots, computes
     or looks up the answer, and speaks a dialog."""
 
+    # -- the screen: the figure the answer is about ------------------------
+
+    def _show(self, key, dims=None, mark=None, hyp=None, worked=None):
+        """Shows the figure for an answer - "what is a rhombus" shows a
+        rhombus, "the area of a rectangle with length 5 and width 3" that
+        rectangle with "5 × 3 = 15" under it. Only when there is a screen
+        and the show_pictures setting is on (it is by default)."""
+        try:
+            if not self.settings.get("show_pictures", True) or not self.gui.connected:
+                return
+            body = figure(key, dims, mark, self.lang, hyp=hyp)
+            if not body:
+                return
+            if worked:
+                body += text(200, 375, worked, 30, WHITE, weight="bold")
+            self.gui["title"] = term_name(key, self.lang)
+            self.gui["caption"] = ""
+            self.gui["fill"] = "PreserveAspectFit"
+            self.gui["background_color"] = "#000000"
+            self.gui["image"] = data_uri(svg(body))
+            self.gui.show_page("SYSTEM_ImageFrame", override_idle=20)
+        except Exception as e:  # a picture must never stop the answer
+            self.log.debug(f"no picture: {e}")
+
     @common_query()
     def handle_common_query(self, phrase, lang):
         """Safety net for when the platform's own routing (e.g. a
@@ -318,6 +344,7 @@ class Geometry(OVOSSkill):
         if key is None:
             self.speak_dialog("term_not_understood", {"term": term_raw or ""})
             return
+        self._show(key)
         self.speak_dialog("definition", {"term": term_name(key, self.lang),
                                           "definition": term_definition(key, self.lang)})
 
@@ -332,6 +359,7 @@ class Geometry(OVOSSkill):
                 "property": property_raw or "", "shape": shape_raw or ""})
             return
         formula = formula_words(f"{shape_key}_{property_key}", self.lang)
+        self._show(shape_key, mark=property_key)
         self.speak_dialog("formula_of", {
             "property": term_name(property_key, self.lang),
             "shape": term_name(shape_key, self.lang),
@@ -339,6 +367,7 @@ class Geometry(OVOSSkill):
 
     @intent_handler("pythagoras_theorem.intent")
     def handle_pythagoras_theorem(self, message):
+        self._show("pythagorean", {"leg_a": 3, "leg_b": 4}, hyp=5, worked="a² + b² = c²")
         self.speak_dialog("pythagoras_theorem", {"formula": formula_words("pythagorean", self.lang)})
 
     @intent_handler("area_of_rectangle.intent")
@@ -348,6 +377,8 @@ class Geometry(OVOSSkill):
         if length is None or width is None:
             return
         area = format_number(rectangle_area(length, width))
+        dims = {"length": length, "width": width}
+        self._show("rectangle", dims, "area", worked=equation("rectangle", "area", dims, rectangle_area(length, width), self.lang))
         self.speak_dialog("area_of_rectangle", {
             "length": format_number(length), "width": format_number(width), "area": area})
 
@@ -358,6 +389,8 @@ class Geometry(OVOSSkill):
         if length is None or width is None:
             return
         perimeter = format_number(rectangle_perimeter(length, width))
+        dims = {"length": length, "width": width}
+        self._show("rectangle", dims, "perimeter", worked=equation("rectangle", "perimeter", dims, rectangle_perimeter(length, width), self.lang))
         self.speak_dialog("perimeter_of_rectangle", {
             "length": format_number(length), "width": format_number(width), "perimeter": perimeter})
 
@@ -367,6 +400,7 @@ class Geometry(OVOSSkill):
         if side is None:
             return
         area = format_number(square_area(side))
+        self._show("square", {"side": side}, "area", worked=equation("square", "area", {"side": side}, square_area(side), self.lang))
         self.speak_dialog("area_of_square", {"side": format_number(side), "area": area})
 
     @intent_handler("perimeter_of_square.intent")
@@ -375,6 +409,7 @@ class Geometry(OVOSSkill):
         if side is None:
             return
         perimeter = format_number(square_perimeter(side))
+        self._show("square", {"side": side}, "perimeter", worked=equation("square", "perimeter", {"side": side}, square_perimeter(side), self.lang))
         self.speak_dialog("perimeter_of_square", {"side": format_number(side), "perimeter": perimeter})
 
     @intent_handler("area_of_triangle.intent")
@@ -384,6 +419,8 @@ class Geometry(OVOSSkill):
         if base is None or height is None:
             return
         area = format_number(triangle_area(base, height))
+        dims = {"base": base, "height": height}
+        self._show("triangle", dims, "area", worked=equation("triangle", "area", dims, triangle_area(base, height), self.lang))
         self.speak_dialog("area_of_triangle", {
             "base": format_number(base), "height": format_number(height), "area": area})
 
@@ -393,6 +430,7 @@ class Geometry(OVOSSkill):
         if radius is None:
             return
         area = format_number(circle_area(radius))
+        self._show("circle", {"radius": radius}, "area", worked=equation("circle", "area", {"radius": radius}, circle_area(radius), self.lang))
         self.speak_dialog("area_of_circle", {"radius": format_number(radius), "area": area})
 
     @intent_handler("circumference_of_circle.intent")
@@ -401,6 +439,7 @@ class Geometry(OVOSSkill):
         if radius is None:
             return
         circumference = format_number(circle_circumference(radius))
+        self._show("circle", {"radius": radius}, "circumference", worked=equation("circle", "circumference", {"radius": radius}, circle_circumference(radius), self.lang))
         self.speak_dialog("circumference_of_circle", {
             "radius": format_number(radius), "circumference": circumference})
 
@@ -411,5 +450,8 @@ class Geometry(OVOSSkill):
         if leg_a is None or leg_b is None:
             return
         c = format_number(pythagorean_hypotenuse(leg_a, leg_b))
+        dims = {"leg_a": leg_a, "leg_b": leg_b}
+        self._show("right_triangle", dims, "hypotenuse", hyp=pythagorean_hypotenuse(leg_a, leg_b),
+                   worked=equation("pythagorean", None, dims, pythagorean_hypotenuse(leg_a, leg_b), self.lang))
         self.speak_dialog("hypotenuse_of_right_triangle", {
             "leg_a": format_number(leg_a), "leg_b": format_number(leg_b), "hypotenuse": c})

@@ -14,6 +14,7 @@ the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
 
 - [Glossary](#glossary)
 - [Formulas](#formulas)
+- [On a screen](#on-a-screen)
 - [Usage](#usage)
 - [A utility skill, not an educational one](#a-utility-skill-not-an-educational-one)
 - [Known simplifications](#known-simplifications)
@@ -41,6 +42,23 @@ cylinder, cone, pyramid, rectangular prism).
 - `"what is pythagoras' theorem"` / `"what is the hypotenuse of a
   right triangle with legs 3 and 4"` - the theorem itself, and
   applying it.
+
+## On a screen
+
+With a screen (Emkay, a Mark II, any OVOS GUI) an answer shows its figure:
+"what is a rhombus" shows a rhombus, "what is the radius" a circle with the
+radius in blue, and "what is the area of a rectangle with length 5 and
+width 3" that rectangle with `5 × 3 = 15` under it. The figures are drawn by
+`figures.py` - white on a dark screen, the part the answer is about in blue,
+and no words, so they are the same in every language. Turn them off with
+the `show_pictures` setting.
+
+<p align="center"><img src="docs/figures.svg" width="720" alt="The 24 figures: circle, hexagon, pentagon, rectangle, rhombus, right triangle, square, triangle, cone, cube, cylinder, pyramid, rectangular prism, sphere, and the terms angle, area, circumference, diagonal, diameter, hypotenuse, perimeter, radius, vertex and volume, each with its part in blue."></p>
+
+`figures.py` is also what
+[ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice)
+draws its quizzes with: `figure(key, dims, mark)` gives the drawing,
+`equation(shape, prop, dims, value)` the worked example in numbers.
 
 ## Usage
 ```
