@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi polo raio ao cadrado",
+  "circle_circumference": "dúas veces pi polo raio",
+  "pythagorean": "nun triángulo rectángulo, o cadrado da hipotenusa é igual á suma dos cadrados dos outros dous lados",
+  "rectangle_area": "o longo polo ancho",
+  "rectangle_perimeter": "dúas veces a suma do longo e o ancho",
+  "square_area": "o lado por si mesmo",
+  "square_perimeter": "catro veces o lado",
+  "triangle_area": "a metade da base pola altura"
+}

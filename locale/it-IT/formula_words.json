@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi greco per il raggio al quadrato",
+  "circle_circumference": "due per pi greco per il raggio",
+  "pythagorean": "in un triangolo rettangolo, il quadrato dell'ipotenusa è uguale alla somma dei quadrati degli altri due lati",
+  "rectangle_area": "la lunghezza per la larghezza",
+  "rectangle_perimeter": "due volte la somma di lunghezza e larghezza",
+  "square_area": "il lato per sé stesso",
+  "square_perimeter": "quattro volte il lato",
+  "triangle_area": "la metà della base per l'altezza"
+}

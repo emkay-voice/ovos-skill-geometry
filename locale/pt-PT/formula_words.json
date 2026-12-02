@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi vezes o raio ao quadrado",
+  "circle_circumference": "duas vezes pi vezes o raio",
+  "pythagorean": "num triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos outros dois lados",
+  "rectangle_area": "o comprimento vezes a largura",
+  "rectangle_perimeter": "duas vezes a soma do comprimento e da largura",
+  "square_area": "o lado vezes ele próprio",
+  "square_perimeter": "quatro vezes o lado",
+  "triangle_area": "a metade da base vezes a altura"
+}

@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "l'espai entre dues línies que es troben en un punt, mesurat en graus",
+  "area": "la quantitat d'espai dins d'una figura plana",
+  "circle": "una figura rodona en què tots els punts de la vora són a la mateixa distància del centre",
+  "circumference": "la longitud del contorn d'un cercle",
+  "cone": "un cos amb una base circular que s'estreny fins a un punt",
+  "cube": "un cos amb sis cares quadrades iguals",
+  "cylinder": "un cos amb dues bases circulars paral·leles unides per una superfície corba",
+  "diagonal": "una línia recta que uneix dos vèrtexs no veïns d'una figura",
+  "diameter": "la distància d'un costat a l'altre d'un cercle passant pel centre, el doble del radi",
+  "hexagon": "una figura amb sis costats rectes",
+  "hypotenuse": "el costat més llarg d'un triangle rectangle, oposat a l'angle recte",
+  "pentagon": "una figura amb cinc costats rectes",
+  "perimeter": "la longitud total del contorn d'una figura",
+  "pyramid": "un cos amb una base de polígon i cares triangulars que es troben en un punt",
+  "radius": "la distància del centre d'un cercle fins a la vora",
+  "rectangle": "una figura amb quatre angles rectes i els costats oposats de la mateixa llargada",
+  "rectangular_prism": "un cos amb sis cares rectangulars, com una capsa",
+  "rhombus": "una figura amb quatre costats iguals i els angles oposats iguals, com un quadrat inclinat",
+  "right_triangle": "un triangle amb un angle de noranta graus",
+  "sphere": "un cos perfectament rodó, com una pilota",
+  "square": "una figura amb quatre costats iguals i quatre angles rectes",
+  "triangle": "una figura amb tres costats rectes i tres angles",
+  "vertex": "el punt on es troben dos o més costats d'una figura",
+  "volume": "la quantitat d'espai dins d'un cos sòlid"
+}

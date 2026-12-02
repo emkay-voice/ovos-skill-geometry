@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "puntu batean elkartzen diren bi lerroen arteko tartea, gradutan neurtua",
+  "area": "irudi lau baten barruko espazioa",
+  "circle": "ertzeko puntu guztiak erdigunetik distantzia berera dituen irudi biribila",
+  "circumference": "zirkulu baten inguruko luzera",
+  "cone": "puntu bateraino estutzen den oinarri zirkular bat duen gorputza",
+  "cube": "sei aurpegi karratu berdin dituen gorputza",
+  "cylinder": "gainazal kurbatu batek lotutako bi oinarri zirkular paralelo dituen gorputza",
+  "diagonal": "irudi baten ondoz ondokoak ez diren bi erpin lotzen dituen lerro zuzena",
+  "diameter": "zirkulu bat erdigunetik zeharkatzen duen distantzia, erradioaren bikoitza",
+  "hexagon": "sei alde zuzen dituen irudia",
+  "hypotenuse": "triangelu zuzen baten alderik luzeena, angelu zuzenaren aurrean dagoena",
+  "pentagon": "bost alde zuzen dituen irudia",
+  "perimeter": "irudi baten inguruko luzera osoa",
+  "pyramid": "poligono-oinarria eta puntu batean elkartzen diren aurpegi triangeluarrak dituen gorputza",
+  "radius": "zirkulu baten erdigunetik ertzera dagoen distantzia",
+  "rectangle": "lau angelu zuzen eta luzera bereko aurkako aldeak dituen irudia",
+  "rectangular_prism": "sei aurpegi laukizuzen dituen gorputza, kutxa bat bezala",
+  "rhombus": "lau alde berdin eta aurkako angelu berdinak dituen irudia, karratu okertu baten antzekoa",
+  "right_triangle": "laurogeita hamar graduko angelu bat duen triangelua",
+  "sphere": "guztiz biribila den gorputza, baloi bat bezala",
+  "square": "lau alde berdin eta lau angelu zuzen dituen irudia",
+  "triangle": "hiru alde zuzen eta hiru angelu dituen irudia",
+  "vertex": "irudi baten bi alde edo gehiago elkartzen diren puntua",
+  "volume": "gorputz solido baten barruko espazioa"
+}

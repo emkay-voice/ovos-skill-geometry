@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi per el radi al quadrat",
+  "circle_circumference": "dues vegades pi per el radi",
+  "pythagorean": "en un triangle rectangle, el quadrat de la hipotenusa és igual a la suma dels quadrats dels altres dos costats",
+  "rectangle_area": "la llargada per l'amplada",
+  "rectangle_perimeter": "dues vegades la suma de la llargada i l'amplada",
+  "square_area": "el costat per si mateix",
+  "square_perimeter": "quatre vegades el costat",
+  "triangle_area": "la meitat de la base per l'altura"
+}

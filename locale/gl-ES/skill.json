@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Xeometría",
+  "description": "Coñecementos de xeometría - definicións de figuras e termos, fórmulas e cálculos para rectángulos, cadrados, triángulos, círculos e o teorema de Pitágoras. Totalmente sen conexión.",
+  "examples": [
+    "que é un rombo",
+    "cal é a área dun rectángulo de longo 5 e ancho 3",
+    "cal é a hipotenusa dun triángulo rectángulo con catetos 3 e 4",
+    "que é o teorema de pitágoras"
+  ],
+  "tags": [
+    "xeometría",
+    "matemáticas",
+    "figuras",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

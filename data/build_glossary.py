@@ -297,7 +297,15 @@ FORMULA_WORDS = {
 
 # ---------------------------------------------------------------
 # Write everything out
-LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
+# Emkay's further languages live in glossary_more.py
+import sys  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import glossary_more  # noqa: E402
+
+NAMES.update(glossary_more.NAMES)
+DEFINITIONS.update(glossary_more.DEFINITIONS)
+FORMULA_WORDS.update(glossary_more.FORMULA_WORDS)
+LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es", "it-it", "nl-nl", "pt-br", "pt-pt", "ca-es", "gl-es", "eu-es"]
 
 with open(REPO / "data" / "glossary.json", "w", encoding="utf-8") as f:
     json.dump(GLOSSARY, f, ensure_ascii=False, indent=2, sort_keys=True)

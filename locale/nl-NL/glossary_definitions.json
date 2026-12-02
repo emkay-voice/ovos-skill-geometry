@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "de ruimte tussen twee lijnen die in een punt samenkomen, gemeten in graden",
+  "area": "de hoeveelheid ruimte binnen een platte figuur",
+  "circle": "een ronde figuur waarvan elk punt op de rand even ver van het middelpunt ligt",
+  "circumference": "de lengte van de rand rondom een cirkel",
+  "cone": "een ruimtelijke figuur met een rond grondvlak dat uitloopt in één punt",
+  "cube": "een ruimtelijke figuur met zes gelijke vierkante vlakken",
+  "cylinder": "een ruimtelijke figuur met twee evenwijdige ronde uiteinden, verbonden door een gebogen wand",
+  "diagonal": "een rechte lijn tussen twee hoeken van een figuur die niet naast elkaar liggen",
+  "diameter": "de afstand dwars door een cirkel via het middelpunt, twee keer de straal",
+  "hexagon": "een figuur met zes rechte zijden",
+  "hypotenuse": "de langste zijde van een rechthoekige driehoek, tegenover de rechte hoek",
+  "pentagon": "een figuur met vijf rechte zijden",
+  "perimeter": "de totale lengte rondom een figuur",
+  "pyramid": "een ruimtelijke figuur met een veelhoek als grondvlak en driehoekige zijvlakken die in één punt samenkomen",
+  "radius": "de afstand van het middelpunt van een cirkel tot de rand",
+  "rectangle": "een figuur met vier rechte hoeken waarvan de overstaande zijden even lang zijn",
+  "rectangular_prism": "een ruimtelijke figuur met zes rechthoekige vlakken, zoals een doos",
+  "rhombus": "een figuur met vier gelijke zijden en gelijke overstaande hoeken, als een scheef vierkant",
+  "right_triangle": "een driehoek met één hoek van negentig graden",
+  "sphere": "een volmaakt ronde ruimtelijke figuur, zoals een bal",
+  "square": "een figuur met vier gelijke zijden en vier rechte hoeken",
+  "triangle": "een figuur met drie rechte zijden en drie hoeken",
+  "vertex": "het punt waar twee of meer zijden van een figuur samenkomen",
+  "volume": "de hoeveelheid ruimte binnen een ruimtelijke figuur"
+}

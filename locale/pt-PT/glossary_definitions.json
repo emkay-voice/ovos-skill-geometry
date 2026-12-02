@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "o espaço entre duas linhas que se encontram num ponto, medido em graus",
+  "area": "a quantidade de espaço dentro de uma figura plana",
+  "circle": "uma figura redonda em que todos os pontos da borda estão à mesma distância do centro",
+  "circumference": "o comprimento da volta de um círculo",
+  "cone": "um sólido com uma base circular que se estreita até um ponto",
+  "cube": "um sólido com seis faces quadradas iguais",
+  "cylinder": "um sólido com duas bases circulares paralelas unidas por uma superfície curva",
+  "diagonal": "uma linha reta que liga dois cantos não vizinhos de uma figura",
+  "diameter": "a distância de um lado ao outro de um círculo passando pelo centro, o dobro do raio",
+  "hexagon": "uma figura com seis lados retos",
+  "hypotenuse": "o lado mais longo de um triângulo retângulo, oposto ao ângulo reto",
+  "pentagon": "uma figura com cinco lados retos",
+  "perimeter": "o comprimento total da volta de uma figura",
+  "pyramid": "um sólido com uma base em polígono e faces triangulares que se encontram num ponto",
+  "radius": "a distância do centro de um círculo até à sua borda",
+  "rectangle": "uma figura com quatro ângulos retos e os lados opostos do mesmo comprimento",
+  "rectangular_prism": "um sólido com seis faces retangulares, como uma caixa",
+  "rhombus": "uma figura com quatro lados iguais e os ângulos opostos iguais, como um quadrado inclinado",
+  "right_triangle": "um triângulo com um ângulo de noventa graus",
+  "sphere": "um sólido perfeitamente redondo, como uma bola",
+  "square": "uma figura com quatro lados iguais e quatro ângulos retos",
+  "triangle": "uma figura com três lados retos e três ângulos",
+  "vertex": "o ponto onde dois ou mais lados de uma figura se encontram",
+  "volume": "a quantidade de espaço dentro de uma figura sólida"
+}

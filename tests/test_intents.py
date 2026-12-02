@@ -138,7 +138,7 @@ def test_what_is_needs_a_known_term():
     every glossary term is in the vocabulary, and the catch-all template is gone."""
     from pathlib import Path
     loc = Path(__file__).resolve().parents[1] / "locale"
-    for lang in ("en-us", "da-dk", "de-de", "es-es", "fr-fr"):
+    for lang in sorted(p.parent.name.lower() for p in loc.glob("*/skill.json")):
         assert len((loc / _cased(lang) / "GeometryTerm.voc").read_text(encoding="utf-8").split()) >= 20, lang
         assert (loc / _cased(lang) / "WhatIs.voc").exists(), lang
         assert not (loc / _cased(lang) / "what_is.intent").exists(), lang

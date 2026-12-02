@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometria",
+  "description": "Conhecimentos de geometria - definições de figuras e termos, fórmulas e cálculos para retângulos, quadrados, triângulos, círculos e o teorema de Pitágoras. Totalmente offline.",
+  "examples": [
+    "o que é um losango",
+    "qual é a área de um retângulo com comprimento 5 e largura 3",
+    "qual é a hipotenusa de um triângulo retângulo com catetos 3 e 4",
+    "o que é o teorema de pitágoras"
+  ],
+  "tags": [
+    "geometria",
+    "matemática",
+    "figuras",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

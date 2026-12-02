@@ -3,8 +3,9 @@
 Geometry knowledge for OVOS - a glossary of 24 terms and shapes
 (radius, area, triangle, cylinder, ...), formulas (recited in words
 and applied numerically) for rectangles, squares, triangles, circles,
-and Pythagoras' theorem. Fully offline, available in English, Danish,
-German, French, and Spanish.
+and Pythagoras' theorem. Fully offline, available in all of Emkay's
+languages: English, Danish, German, Spanish, French, Italian, Dutch,
+Portuguese (Brazil and Portugal), Catalan, Galician and Basque.
 
 It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
 the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).

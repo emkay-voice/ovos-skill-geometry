@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometria",
+  "description": "Geometriako ezagutza - irudien eta terminoen definizioak, formulak eta kalkuluak laukizuzen, karratu, triangelu, zirkulu eta Pitagorasen teoremarako. Konexiorik gabe.",
+  "examples": [
+    "zer da erronboa",
+    "zein da 5 luzera eta 3 zabalera dituen laukizuzen baten azalera",
+    "zer da pitagorasen teorema"
+  ],
+  "tags": [
+    "geometria",
+    "matematika",
+    "irudiak",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

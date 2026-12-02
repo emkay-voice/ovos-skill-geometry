@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometria",
+  "description": "Coneixements de geometria - definicions de figures i termes, fórmules i càlculs per a rectangles, quadrats, triangles, cercles i el teorema de Pitàgores. Totalment fora de línia.",
+  "examples": [
+    "què és un rombe",
+    "quina és l'àrea d'un rectangle de llargada 5 i amplada 3",
+    "quina és la hipotenusa d'un triangle rectangle amb catets 3 i 4",
+    "què és el teorema de pitàgores"
+  ],
+  "tags": [
+    "geometria",
+    "matemàtiques",
+    "figures",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

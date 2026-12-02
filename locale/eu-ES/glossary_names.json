@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> the term's spoken name in this language."
+  ],
+  "angle": "angelua",
+  "area": "azalera",
+  "circle": "zirkulua",
+  "circumference": "zirkunferentzia",
+  "cone": "konoa",
+  "cube": "kuboa",
+  "cylinder": "zilindroa",
+  "diagonal": "diagonala",
+  "diameter": "diametroa",
+  "hexagon": "hexagonoa",
+  "hypotenuse": "hipotenusa",
+  "pentagon": "pentagonoa",
+  "perimeter": "perimetroa",
+  "pyramid": "piramidea",
+  "radius": "erradioa",
+  "rectangle": "laukizuzena",
+  "rectangular_prism": "prisma laukizuzena",
+  "rhombus": "erronboa",
+  "right_triangle": "triangelu zuzena",
+  "sphere": "esfera",
+  "square": "karratua",
+  "triangle": "triangelua",
+  "vertex": "erpina",
+  "volume": "bolumena"
+}

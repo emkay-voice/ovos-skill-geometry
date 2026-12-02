@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi bider erradioa ber bi",
+  "circle_circumference": "bi bider pi bider erradioa",
+  "pythagorean": "triangelu zuzen batean, hipotenusaren karratua beste bi aldeen karratuen baturaren berdina da",
+  "rectangle_area": "luzera bider zabalera",
+  "rectangle_perimeter": "bi bider luzeraren eta zabaleraren batura",
+  "square_area": "aldea bider aldea",
+  "square_perimeter": "lau bider aldea",
+  "triangle_area": "oinarriaren erdia bider altuera"
+}

@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> the term's spoken name in this language."
+  ],
+  "angle": "hoek",
+  "area": "oppervlakte",
+  "circle": "cirkel",
+  "circumference": "omtrek",
+  "cone": "kegel",
+  "cube": "kubus",
+  "cylinder": "cilinder",
+  "diagonal": "diagonaal",
+  "diameter": "diameter",
+  "hexagon": "zeshoek",
+  "hypotenuse": "schuine zijde",
+  "pentagon": "vijfhoek",
+  "perimeter": "omtrek",
+  "pyramid": "piramide",
+  "radius": "straal",
+  "rectangle": "rechthoek",
+  "rectangular_prism": "balk",
+  "rhombus": "ruit",
+  "right_triangle": "rechthoekige driehoek",
+  "sphere": "bol",
+  "square": "vierkant",
+  "triangle": "driehoek",
+  "vertex": "hoekpunt",
+  "volume": "inhoud"
+}

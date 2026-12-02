@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometria",
+  "description": "Conoscenze di geometria - definizioni di figure e termini, formule e calcoli per rettangoli, quadrati, triangoli, cerchi e il teorema di Pitagora. Completamente offline.",
+  "examples": [
+    "cos'è un rombo",
+    "qual è l'area di un rettangolo con lunghezza 5 e larghezza 3",
+    "qual è l'ipotenusa di un triangolo rettangolo con cateti 3 e 4",
+    "cos'è il teorema di pitagora"
+  ],
+  "tags": [
+    "geometria",
+    "matematica",
+    "figure",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

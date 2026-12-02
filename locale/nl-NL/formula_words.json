@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi keer de straal in het kwadraat",
+  "circle_circumference": "twee keer pi keer de straal",
+  "pythagorean": "in een rechthoekige driehoek is het kwadraat van de schuine zijde gelijk aan de som van de kwadraten van de andere twee zijden",
+  "rectangle_area": "de lengte keer de breedte",
+  "rectangle_perimeter": "twee keer de som van de lengte en de breedte",
+  "square_area": "de zijde keer zichzelf",
+  "square_perimeter": "vier keer de zijde",
+  "triangle_area": "de helft van de basis keer de hoogte"
+}

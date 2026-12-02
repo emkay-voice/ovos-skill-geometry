@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> the term's spoken name in this language."
+  ],
+  "angle": "angle",
+  "area": "àrea",
+  "circle": "cercle",
+  "circumference": "circumferència",
+  "cone": "con",
+  "cube": "cub",
+  "cylinder": "cilindre",
+  "diagonal": "diagonal",
+  "diameter": "diàmetre",
+  "hexagon": "hexàgon",
+  "hypotenuse": "hipotenusa",
+  "pentagon": "pentàgon",
+  "perimeter": "perímetre",
+  "pyramid": "piràmide",
+  "radius": "radi",
+  "rectangle": "rectangle",
+  "rectangular_prism": "prisma rectangular",
+  "rhombus": "rombe",
+  "right_triangle": "triangle rectangle",
+  "sphere": "esfera",
+  "square": "quadrat",
+  "triangle": "triangle",
+  "vertex": "vèrtex",
+  "volume": "volum"
+}

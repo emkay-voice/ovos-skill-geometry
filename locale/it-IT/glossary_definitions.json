@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "lo spazio tra due linee che si incontrano in un punto, misurato in gradi",
+  "area": "la quantità di spazio dentro una figura piana",
+  "circle": "una figura rotonda in cui ogni punto del bordo è alla stessa distanza dal centro",
+  "circumference": "la lunghezza del contorno di un cerchio",
+  "cone": "un solido con una base circolare che si restringe fino a un punto",
+  "cube": "un solido con sei facce quadrate uguali",
+  "cylinder": "un solido con due basi circolari parallele unite da una superficie curva",
+  "diagonal": "una linea retta che collega due angoli non vicini di una figura",
+  "diameter": "la distanza attraverso un cerchio passando per il centro, il doppio del raggio",
+  "hexagon": "una figura con sei lati dritti",
+  "hypotenuse": "il lato più lungo di un triangolo rettangolo, opposto all'angolo retto",
+  "pentagon": "una figura con cinque lati dritti",
+  "perimeter": "la lunghezza totale del contorno di una figura",
+  "pyramid": "un solido con una base a poligono e facce triangolari che si incontrano in un punto",
+  "radius": "la distanza dal centro di un cerchio al suo bordo",
+  "rectangle": "una figura con quattro angoli retti e i lati opposti della stessa lunghezza",
+  "rectangular_prism": "un solido con sei facce rettangolari, come una scatola",
+  "rhombus": "una figura con quattro lati uguali e gli angoli opposti uguali, come un quadrato inclinato",
+  "right_triangle": "un triangolo con un angolo di novanta gradi",
+  "sphere": "un solido perfettamente rotondo, come una palla",
+  "square": "una figura con quattro lati uguali e quattro angoli retti",
+  "triangle": "una figura con tre lati dritti e tre angoli",
+  "vertex": "il punto in cui si incontrano due o più lati di una figura",
+  "volume": "la quantità di spazio dentro una figura solida"
+}

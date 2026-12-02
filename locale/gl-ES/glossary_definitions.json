@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, hand-authored (no external dataset for this skill, unlike ovos-skill-geography's country data). da-dk/de-de use the SAME word for 'perimeter' and 'circumference' ('omkreds'/'Umfang') - a real, documented linguistic fact, not a bug; see DEVELOPMENT.md."
+  ],
+  "angle": "o espazo entre dúas liñas que se xuntan nun punto, medido en graos",
+  "area": "a cantidade de espazo dentro dunha figura plana",
+  "circle": "unha figura redonda na que todos os puntos do bordo están á mesma distancia do centro",
+  "circumference": "a lonxitude do contorno dun círculo",
+  "cone": "un corpo cunha base circular que se estreita ata un punto",
+  "cube": "un corpo con seis caras cadradas iguais",
+  "cylinder": "un corpo con dúas bases circulares paralelas unidas por unha superficie curva",
+  "diagonal": "unha liña recta que une dous vértices non veciños dunha figura",
+  "diameter": "a distancia dun lado ao outro dun círculo pasando polo centro, o dobre do raio",
+  "hexagon": "unha figura con seis lados rectos",
+  "hypotenuse": "o lado máis longo dun triángulo rectángulo, oposto ao ángulo recto",
+  "pentagon": "unha figura con cinco lados rectos",
+  "perimeter": "a lonxitude total do contorno dunha figura",
+  "pyramid": "un corpo cunha base de polígono e caras triangulares que se xuntan nun punto",
+  "radius": "a distancia do centro dun círculo ata o seu bordo",
+  "rectangle": "unha figura con catro ángulos rectos e os lados opostos da mesma lonxitude",
+  "rectangular_prism": "un corpo con seis caras rectangulares, coma unha caixa",
+  "rhombus": "unha figura con catro lados iguais e os ángulos opostos iguais, coma un cadrado inclinado",
+  "right_triangle": "un triángulo cun ángulo de noventa graos",
+  "sphere": "un corpo perfectamente redondo, coma unha pelota",
+  "square": "unha figura con catro lados iguais e catro ángulos rectos",
+  "triangle": "unha figura con tres lados rectos e tres ángulos",
+  "vertex": "o punto onde se xuntan dous ou máis lados dunha figura",
+  "volume": "a cantidade de espazo dentro dun corpo sólido"
+}

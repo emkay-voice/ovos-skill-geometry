@@ -14,9 +14,11 @@
 
 """Tests for data integrity - the glossary and formula_words cover
 every key, every locale, consistently."""
+from pathlib import Path
+
 import pytest
 
-LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
+LOCALES = sorted(p.parent.name.lower() for p in (Path(__file__).resolve().parents[1] / "locale").glob("*/skill.json"))
 
 
 def test_glossary_has_24_terms():

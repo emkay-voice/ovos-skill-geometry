@@ -188,7 +188,7 @@ SKILL_JSON = {
             "what is the hypotenuse of a right triangle with legs 3 and 4",
             "what is pythagoras' theorem",
         ],
-        "tags": ["geometry", "reference", "math", "shapes"],
+        "tags": ["geometry", "reference", "math", "shapes", "information"],
     },
     "da-dk": {
         "name": "Geometri",
@@ -247,13 +247,23 @@ def _cased(lang):
     return f"{a}-{b.upper()}" if b else a
 
 
-LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
+# Emkay's further languages live in locale_more.py
+import sys  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import locale_more  # noqa: E402
+
+INTENTS.update(locale_more.INTENTS)
+DIALOGS.update(locale_more.DIALOGS)
+SKILL_JSON.update(locale_more.SKILL_JSON)
+LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es", "it-it", "nl-nl", "pt-br", "pt-pt", "ca-es", "gl-es", "eu-es"]
 
 for lang in LOCALES:
     lang_dir = REPO / "locale" / _cased(lang)
     lang_dir.mkdir(parents=True, exist_ok=True)
 
     for name, lines in INTENTS[lang].items():
+        if name == "what_is":  # vocabulary now, see tools/make_vocab.py
+            continue
         (lang_dir / f"{name}.intent").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     for name, text in DIALOGS[lang].items():
@@ -270,11 +280,12 @@ for lang in LOCALES:
         "name": sj["name"],
         "description": sj["description"],
         "examples": sj["examples"],
-        "tags": sj["tags"],
+        "tags": sj["tags"] + ["emkay"],
         "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png",
     }
     with open(lang_dir / "skill.json", "w", encoding="utf-8") as f:
         json.dump(skill_json, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 print(f"Wrote {len(INTENTS['en-us'])} intents x {len(LOCALES)} locales,",
       f"{len(DIALOGS['en-us'])} dialogs x {len(LOCALES)} locales, skill.json x {len(LOCALES)}")

@@ -27,6 +27,7 @@ Run after changing glossary_names.json:
     python tools/make_vocab.py
 """
 import json
+import sys
 from pathlib import Path
 
 LOCALE = Path(__file__).resolve().parents[1] / "locale"
@@ -45,6 +46,12 @@ PHRASES = {
     "es-es": ["qué es"],
     "fr-fr": ["qu'est-ce qu'", "qu'est-ce que", "c'est quoi"],
 }
+
+# Emkay's further languages (data/locale_more.py)
+sys.path.insert(0, str(LOCALE.parent / "data"))
+from locale_more import WHAT_IS  # noqa: E402
+
+PHRASES.update(WHAT_IS)
 
 for lang, phrases in PHRASES.items():
     loc = LOCALE / _cased(lang)

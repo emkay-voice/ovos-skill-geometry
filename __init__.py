@@ -251,10 +251,19 @@ QUESTION_PREFIXES = {
               "was ist das ", "was ist "],
     "fr-fr": ["qu'est-ce qu'un ", "qu'est-ce qu'une ", "qu'est-ce que ", "qu'est-ce qu' "],
     "es-es": ["qué es un ", "qué es una ", "qué es "],
+    "it-it": ["cos'è un ", "cos'è una ", "cos'è il ", "cos'è la ", "cos'è l'", "cos'è "],
+    "nl-nl": ["wat is een ", "wat is de ", "wat is het ", "wat is "],
+    "pt-br": ["o que é um ", "o que é uma ", "o que é o ", "o que é a ", "o que é "],
+    "pt-pt": ["o que é um ", "o que é uma ", "o que é o ", "o que é a ", "o que é "],
+    "ca-es": ["què és un ", "què és una ", "què és el ", "què és la ", "què és "],
+    "gl-es": ["que é un ", "que é unha ", "que é o ", "que é a ", "que é "],
+    "eu-es": ["zer da "],
 }
 PYTHAGORAS_WORDS = {
     "en-us": "pythagoras", "da-dk": "pythagoras", "de-de": "pythagoras",
-    "fr-fr": "pythagore", "es-es": "pitágoras",
+    "fr-fr": "pythagore", "es-es": "pitágoras", "it-it": "pitagora", "nl-nl": "pythagoras",
+    "pt-br": "pitágoras", "pt-pt": "pitágoras", "ca-es": "pitàgores", "gl-es": "pitágoras",
+    "eu-es": "pitagoras",
 }
 
 
