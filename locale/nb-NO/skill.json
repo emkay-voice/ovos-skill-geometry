@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometri",
+  "description": "Geometrisk kunnskap – definisjoner av figurer og begreper, formler, og utregninger for rektangler, kvadrater, trekanter, sirkler og pytagoras' setning. Helt uten nett.",
+  "examples": [
+    "hva er en rombe",
+    "hva er formelen for arealet av en sirkel",
+    "hva er arealet av et rektangel med lengden 5 og bredden 3",
+    "hva er hypotenusen i en rettvinklet trekant med katetene 3 og 4",
+    "hva er pytagoras' setning"
+  ],
+  "tags": [
+    "geometri",
+    "oppslag",
+    "matematikk",
+    "figurer",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

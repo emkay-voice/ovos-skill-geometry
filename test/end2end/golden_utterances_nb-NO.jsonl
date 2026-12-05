@@ -1,0 +1,12 @@
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er arealet av en sirkel med radius 5", "lang": "nb-NO", "intent_label": "area_of_circle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er arealet av et rektangel med lengden 5 og bredden 4", "lang": "nb-NO", "intent_label": "area_of_rectangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er arealet av et kvadrat med siden 5", "lang": "nb-NO", "intent_label": "area_of_square", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er arealet av en trekant med grunnlinjen 5 og høyden 5", "lang": "nb-NO", "intent_label": "area_of_triangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er omkretsen av en sirkel med radius 3", "lang": "nb-NO", "intent_label": "circumference_of_circle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er formelen for areal av en sirkel", "lang": "nb-NO", "intent_label": "formula_of", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er hypotenusen i en rettvinklet trekant med katetene 5 og 4", "lang": "nb-NO", "intent_label": "hypotenuse_of_right_triangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er omkretsen av et rektangel med lengden 3 og bredden 6", "lang": "nb-NO", "intent_label": "perimeter_of_rectangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er omkretsen av et kvadrat med siden 3", "lang": "nb-NO", "intent_label": "perimeter_of_square", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er pytagoras' setning", "lang": "nb-NO", "intent_label": "pythagoras_theorem", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er en vinkel", "lang": "nb-NO", "intent_label": "what_is", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "hva er hypotenus", "lang": "nb-NO", "intent_label": "what_is", "machine_generated": true, "needs_manual": true}

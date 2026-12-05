@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, machine translated (emkay-voice/design#3). As in Danish, Swedish and Norwegian use the SAME word for 'perimeter' and 'circumference' ('omkrets'); see DEVELOPMENT.md."
+  ],
+  "angle": "rommet mellom to linjer som møtes i et punkt, målt i grader",
+  "area": "hvor mye plass det er inne i en todimensjonal figur",
+  "circle": "en rund figur der hvert punkt på kanten har samme avstand til sentrum",
+  "circumference": "avstanden rundt en sirkel",
+  "cone": "en tredimensjonal figur med en rund bunn som smalner av til ett enkelt punkt",
+  "cube": "en tredimensjonal figur med seks like store kvadratiske sider",
+  "cylinder": "en tredimensjonal figur med to parallelle runde ender forbundet av en buet overflate",
+  "diagonal": "en rett linje som forbinder to hjørner i en figur som ikke ligger ved siden av hverandre",
+  "diameter": "avstanden tvers over en sirkel gjennom sentrum, det dobbelte av radius",
+  "hexagon": "en figur med seks rette sider",
+  "hypotenuse": "den lengste siden i en rettvinklet trekant, motsatt den rette vinkelen",
+  "pentagon": "en figur med fem rette sider",
+  "perimeter": "den samlede avstanden rundt en figur",
+  "pyramid": "en tredimensjonal figur med en mangekantet bunn og trekantede sider som møtes i et punkt",
+  "radius": "avstanden fra midten av en sirkel til kanten",
+  "rectangle": "en figur med fire rette vinkler og motstående sider av samme lengde",
+  "rectangular_prism": "en tredimensjonal figur med seks rektangulære sider, som en kasse",
+  "rhombus": "en figur med fire like lange sider der motstående vinkler er like, som et skjevt kvadrat",
+  "right_triangle": "en trekant med en vinkel på nitti grader",
+  "sphere": "en helt rund tredimensjonal figur, som en ball",
+  "square": "en figur med fire like lange sider og fire rette vinkler",
+  "triangle": "en figur med tre rette sider og tre vinkler",
+  "vertex": "punktet der to eller flere kanter av en figur møtes",
+  "volume": "hvor mye plass det er inne i en tredimensjonal figur"
+}

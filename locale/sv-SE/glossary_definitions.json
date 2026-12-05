@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> one-sentence definition, machine translated (emkay-voice/design#3). As in Danish, Swedish and Norwegian use the SAME word for 'perimeter' and 'circumference' ('omkrets'); see DEVELOPMENT.md."
+  ],
+  "angle": "utrymmet mellan två linjer som möts i en punkt, mätt i grader",
+  "area": "hur mycket plats det finns inuti en tvådimensionell figur",
+  "circle": "en rund figur där varje punkt på kanten har samma avstånd till mitten",
+  "circumference": "avståndet runt en cirkel",
+  "cone": "en tredimensionell figur med en rund botten som smalnar av till en enda punkt",
+  "cube": "en tredimensionell figur med sex lika stora kvadratiska sidor",
+  "cylinder": "en tredimensionell figur med två parallella runda ändar förbundna av en böjd yta",
+  "diagonal": "en rak linje som förbinder två hörn i en figur som inte ligger bredvid varandra",
+  "diameter": "avståndet tvärs över en cirkel genom dess mitt, dubbelt så långt som radien",
+  "hexagon": "en figur med sex raka sidor",
+  "hypotenuse": "den längsta sidan i en rätvinklig triangel, mitt emot den räta vinkeln",
+  "pentagon": "en figur med fem raka sidor",
+  "perimeter": "det sammanlagda avståndet runt en figur",
+  "pyramid": "en tredimensionell figur med en månghörnig botten och triangulära sidor som möts i en punkt",
+  "radius": "avståndet från mitten av en cirkel till dess kant",
+  "rectangle": "en figur med fyra räta vinklar och motstående sidor av samma längd",
+  "rectangular_prism": "en tredimensionell figur med sex rektangulära sidor, som en låda",
+  "rhombus": "en figur med fyra lika långa sidor där motstående vinklar är lika, som en sned kvadrat",
+  "right_triangle": "en triangel med en vinkel på nittio grader",
+  "sphere": "en helt rund tredimensionell figur, som en boll",
+  "square": "en figur med fyra lika långa sidor och fyra räta vinklar",
+  "triangle": "en figur med tre raka sidor och tre vinklar",
+  "vertex": "den punkt där två eller flera kanter av en figur möts",
+  "volume": "hur mycket plats det finns inuti en tredimensionell figur"
+}
