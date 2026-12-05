@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-geometry"
-version = "0.1.0a2"
+version = "0.1.0"
 description = "Geometry knowledge - shape and term definitions, formulas, and applied calculations for rectangles, squares, triangles, circles, and the Pythagorean theorem. Fully offline."
 readme = "README.md"
 license = {text = "Apache-2.0"}
