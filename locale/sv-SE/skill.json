@@ -1,0 +1,25 @@
+{
+  "skill_id": "ovos-skill-geometry.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geometry",
+  "package_name": "ovos-skill-geometry",
+  "pip_spec": "ovos-skill-geometry",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geometri",
+  "description": "Geometrisk kunskap – definitioner av figurer och begrepp, formler, och uträkningar för rektanglar, kvadrater, trianglar, cirklar och pythagoras sats. Helt offline.",
+  "examples": [
+    "vad är en romb",
+    "vad är formeln för arean av en cirkel",
+    "vad är arean av en rektangel med längden 5 och bredden 3",
+    "vad är hypotenusan i en rätvinklig triangel med kateterna 3 och 4",
+    "vad är pythagoras sats"
+  ],
+  "tags": [
+    "geometri",
+    "uppslag",
+    "matematik",
+    "figurer",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png"
+}

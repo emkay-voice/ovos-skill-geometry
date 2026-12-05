@@ -1,0 +1,29 @@
+{
+  "_notes": [
+    "term key -> the term's spoken name in this language."
+  ],
+  "angle": "vinkel",
+  "area": "area",
+  "circle": "cirkel",
+  "circumference": "omkrets",
+  "cone": "kon",
+  "cube": "kub",
+  "cylinder": "cylinder",
+  "diagonal": "diagonal",
+  "diameter": "diameter",
+  "hexagon": "sexhörning",
+  "hypotenuse": "hypotenusa",
+  "pentagon": "femhörning",
+  "perimeter": "omkrets",
+  "pyramid": "pyramid",
+  "radius": "radie",
+  "rectangle": "rektangel",
+  "rectangular_prism": "rätblock",
+  "rhombus": "romb",
+  "right_triangle": "rätvinklig triangel",
+  "sphere": "klot",
+  "square": "kvadrat",
+  "triangle": "triangel",
+  "vertex": "hörn",
+  "volume": "volym"
+}

@@ -37,7 +37,7 @@ FONT = "system-ui,sans-serif"
 CX, CY = 200, 190          # the middle of the figure's box
 BOX_W, BOX_H = 300, 240    # what a figure may fill
 
-COMMA_LANGS = ("da", "de", "es", "fr", "it", "nl", "pt", "ca", "gl", "eu")
+COMMA_LANGS = ("da", "de", "es", "fr", "it", "nl", "pt", "ca", "gl", "eu", "sv", "nb", "no")
 
 
 def num(value, lang="en-us"):

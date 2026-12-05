@@ -1,0 +1,12 @@
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är arean av en cirkel med radien 5", "lang": "sv-SE", "intent_label": "area_of_circle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är arean av en rektangel med längden 5 och bredden 4", "lang": "sv-SE", "intent_label": "area_of_rectangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är arean av en kvadrat med sidan 5", "lang": "sv-SE", "intent_label": "area_of_square", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är arean av en triangel med basen 5 och höjden 5", "lang": "sv-SE", "intent_label": "area_of_triangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är omkretsen av en cirkel med radien 3", "lang": "sv-SE", "intent_label": "circumference_of_circle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är formeln för area av en cirkel", "lang": "sv-SE", "intent_label": "formula_of", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är hypotenusan i en rätvinklig triangel med kateterna 5 och 4", "lang": "sv-SE", "intent_label": "hypotenuse_of_right_triangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är omkretsen av en rektangel med längden 3 och bredden 6", "lang": "sv-SE", "intent_label": "perimeter_of_rectangle", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är omkretsen av en kvadrat med sidan 3", "lang": "sv-SE", "intent_label": "perimeter_of_square", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är pythagoras sats", "lang": "sv-SE", "intent_label": "pythagoras_theorem", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är en vinkel", "lang": "sv-SE", "intent_label": "what_is", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-geometry.emkay-voice", "utterance": "vad är hypotenusa", "lang": "sv-SE", "intent_label": "what_is", "machine_generated": true, "needs_manual": true}

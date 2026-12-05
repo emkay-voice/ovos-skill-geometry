@@ -258,12 +258,14 @@ QUESTION_PREFIXES = {
     "ca-es": ["què és un ", "què és una ", "què és el ", "què és la ", "què és "],
     "gl-es": ["que é un ", "que é unha ", "que é o ", "que é a ", "que é "],
     "eu-es": ["zer da "],
+    "sv-se": ["vad är en ", "vad är ett ", "vad är "],
+    "nb-no": ["hva er en ", "hva er et ", "hva er "],
 }
 PYTHAGORAS_WORDS = {
     "en-us": "pythagoras", "da-dk": "pythagoras", "de-de": "pythagoras",
     "fr-fr": "pythagore", "es-es": "pitágoras", "it-it": "pitagora", "nl-nl": "pythagoras",
     "pt-br": "pitágoras", "pt-pt": "pitágoras", "ca-es": "pitàgores", "gl-es": "pitágoras",
-    "eu-es": "pitagoras",
+    "eu-es": "pitagoras", "sv-se": "pythagoras", "nb-no": "pytagoras",
 }
 
 

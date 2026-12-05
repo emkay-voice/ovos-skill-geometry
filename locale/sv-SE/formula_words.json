@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi gånger radien i kvadrat",
+  "circle_circumference": "två gånger pi gånger radien",
+  "pythagorean": "i en rätvinklig triangel är hypotenusan i kvadrat lika med summan av de andra två sidornas kvadrater",
+  "rectangle_area": "längden gånger bredden",
+  "rectangle_perimeter": "två gånger summan av längden och bredden",
+  "square_area": "sidan gånger sig själv",
+  "square_perimeter": "fyra gånger sidan",
+  "triangle_area": "hälften av basen gånger höjden"
+}

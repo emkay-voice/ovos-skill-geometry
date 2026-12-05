@@ -52,6 +52,8 @@ sys.path.insert(0, str(LOCALE.parent / "data"))
 from locale_more import WHAT_IS  # noqa: E402
 
 PHRASES.update(WHAT_IS)
+# Swedish and Norwegian Bokmål, machine translated (emkay-voice/design#3)
+PHRASES.update({"sv-se": ["vad är"], "nb-no": ["hva er"]})
 
 for lang, phrases in PHRASES.items():
     loc = LOCALE / _cased(lang)

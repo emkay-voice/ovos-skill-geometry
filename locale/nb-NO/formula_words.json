@@ -1,0 +1,13 @@
+{
+  "_notes": [
+    "formula key -> the formula spoken in words."
+  ],
+  "circle_area": "pi ganger radius i andre",
+  "circle_circumference": "to ganger pi ganger radius",
+  "pythagorean": "i en rettvinklet trekant er hypotenusen i andre lik summen av de to andre sidene i andre",
+  "rectangle_area": "lengden ganger bredden",
+  "rectangle_perimeter": "to ganger summen av lengden og bredden",
+  "square_area": "siden ganger seg selv",
+  "square_perimeter": "fire ganger siden",
+  "triangle_area": "halvparten av grunnlinjen ganger høyden"
+}
