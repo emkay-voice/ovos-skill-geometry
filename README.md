@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geometry
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geometry
 
 Geometry knowledge for OVOS - a glossary of 24 terms and shapes
 (radius, area, triangle, cylinder, ...), formulas (recited in words
@@ -54,7 +54,7 @@ width 3" that rectangle with `5 × 3 = 15` under it. The figures are drawn by
 and no words, so they are the same in every language. Turn them off with
 the `show_pictures` setting.
 
-<p align="center"><img src="docs/figures.svg" width="720" alt="The 24 figures: circle, hexagon, pentagon, rectangle, rhombus, right triangle, square, triangle, cone, cube, cylinder, pyramid, rectangular prism, sphere, and the terms angle, area, circumference, diagonal, diameter, hypotenuse, perimeter, radius, vertex and volume, each with its part in blue."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/docs/figures.svg" width="720" alt="The 24 figures: circle, hexagon, pentagon, rectangle, rhombus, right triangle, square, triangle, cone, cube, cylinder, pyramid, rectangular prism, sphere, and the terms angle, area, circumference, diagonal, diameter, hypotenuse, perimeter, radius, vertex and volume, each with its part in blue."></p>
 
 `figures.py` is also what
 [ovos-skill-geometry-practice](https://github.com/emkay-voice/ovos-skill-geometry-practice)
@@ -113,7 +113,7 @@ pip install ovos-skill-geometry
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-geometry/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Information**
