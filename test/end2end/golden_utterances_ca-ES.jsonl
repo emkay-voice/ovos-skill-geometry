@@ -1,0 +1,4 @@
+{"utterance": "quina és l'àrea d'un rectangle de llargada 5 i amplada 3", "lang": "ca-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "area_of_rectangle.intent", "machine_generated": true}
+{"utterance": "quina és la hipotenusa d'un triangle rectangle amb catets 3 i 4", "lang": "ca-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "hypotenuse_of_right_triangle.intent", "machine_generated": true}
+{"utterance": "què és el teorema de pitàgores", "lang": "ca-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}
+{"utterance": "quin és el teorema de pitàgores", "lang": "ca-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}

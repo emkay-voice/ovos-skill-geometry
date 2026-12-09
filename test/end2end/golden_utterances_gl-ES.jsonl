@@ -1,0 +1,4 @@
+{"utterance": "cal é a área dun rectángulo de longo 5 e ancho 3", "lang": "gl-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "area_of_rectangle.intent", "machine_generated": true}
+{"utterance": "cal é a hipotenusa dun triángulo rectángulo con catetos 3 e 4", "lang": "gl-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "hypotenuse_of_right_triangle.intent", "machine_generated": true}
+{"utterance": "que é o teorema de pitágoras", "lang": "gl-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}
+{"utterance": "cal é o teorema de pitágoras", "lang": "gl-ES", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}

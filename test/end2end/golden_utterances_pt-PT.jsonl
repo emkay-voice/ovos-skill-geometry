@@ -1,0 +1,4 @@
+{"utterance": "qual é a área de um retângulo com comprimento 5 e largura 3", "lang": "pt-PT", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "area_of_rectangle.intent", "machine_generated": true}
+{"utterance": "qual é a hipotenusa de um triângulo retângulo com catetos 3 e 4", "lang": "pt-PT", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "hypotenuse_of_right_triangle.intent", "machine_generated": true}
+{"utterance": "o que é o teorema de pitágoras", "lang": "pt-PT", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}
+{"utterance": "qual é o teorema de pitágoras", "lang": "pt-PT", "skill_id": "ovos-skill-geometry.emkay-voice", "intent_label": "pythagoras_theorem.intent", "machine_generated": true}
